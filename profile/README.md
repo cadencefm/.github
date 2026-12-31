@@ -11,4 +11,8 @@ design the instruments that play them, and turn what you perform into something 
 **[Orrery](https://github.com/cadencefm/orrery)** is a score you can play. Phrases go round in orbits, and unroll
 when you want to see them in a line. [Open it in your browser](https://orrery.cadence.fm/)
 
-They're both free and open source under the MIT license.
+**[Aster](https://github.com/cadencefm/aster)** is a sky you write music in. Everything you make is a ring, from one
+drum sound to the whole song, and lights run between them as it plays.
+[Open it in your browser](https://aster.cadence.fm/)
+
+They're all free and open source under the MIT license.
