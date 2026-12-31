@@ -1,5 +1,3 @@
-# Compositional instruments of music and sound
-
 Write a melody once, and let the bass follow it. Change the melody, and the bass changes with it. In these
 instruments a song is made of things that stay connected, so one idea can grow into a whole piece and you can
 still see where everything came from.
